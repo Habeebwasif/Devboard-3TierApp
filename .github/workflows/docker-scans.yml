@@ -20,13 +20,6 @@ jobs:
               uses: hadolint/hadolint-action@v3.1.0
               with:
                 dockerfile: ${{ matrix.folders}}/Dockerfile
-            - name: Check secrets
-              env:
-               DH_USER: ${{ secrets.DOCKERHUB_USERNAME }}
-               DH_TOKEN: ${{ secrets.DOCKERHUB_TOKEN }}
-              run: |
-                if [ -n "$DH_USER" ]; then echo "username found"; else echo "username EMPTY"; fi
-                if [ -n "$DH_TOKEN" ]; then echo "token found"; else echo "token EMPTY"; fi 
 
             - name: Docker Setup [Login]
               uses: docker/login-action@v4

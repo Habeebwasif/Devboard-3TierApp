@@ -4,8 +4,8 @@ name: DevSecOps
 
 on:
     push:
-        branches: [main, feat/ci-cd]
-        
+        branches: [main]
+
 jobs:
 
     ## ---- CI ----
