@@ -46,7 +46,7 @@ services:
     build: ./frontend
     image: habeebwasif/devboard-frontend:${IMAGE_TAG:-latest}
     depends_on:
-      - backendgit add docker-compose.yml
+      - backend
     ports:
       - "${FRONTEND_HOST_PORT}:4173"   # vite preview serves on 4173 inside the container
 
